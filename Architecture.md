@@ -7,7 +7,15 @@
 - Windows Server provides AD DS and DNS (lab.local)
 - Windows 10 client is domain-joined and enrolled into Intune (MDM)
 
-## Key references
-- Architecture doc: docs/00-overview/architecture.md
-- IP plan: docs/00-overview/ip-plan.md
-- Diagram: docs/00-overview/network-diagram.md
+## References (repo)
+- Architecture overview:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/architecture.md
+
+- IP plan:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/ip-plan.md
+
+- VM inventory:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/vm-inventory.md
+
+- Network diagram:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/network-diagram.md
