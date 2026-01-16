@@ -9,13 +9,13 @@
 
 ## References (repo)
 - Architecture overview:
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/architecture.md
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune/blob/main/docs/00-overview/architecture.md
 
 - IP plan:
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/ip-plan.md
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune/blob/main/docs/00-overview/ip-plan.md
 
 - VM inventory:
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/vm-inventory.md
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune/blob/main/docs/00-overview/vm-inventory.md
 
 - Network diagram:
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/network-diagram.md
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune/blob/main/docs/00-overview/network-diagram.md
