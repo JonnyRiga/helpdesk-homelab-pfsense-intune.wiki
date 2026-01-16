@@ -1,10 +1,12 @@
 # Proof and Evidence
 
 ## Checklist
-- Proof checklist: docs/03-proof/proof-checklist.md
+Proof checklist:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/03-proof/proof-checklist.md
 
 ## Screenshot library
-- Screenshots folder: docs/03-proof/screenshots/
+Screenshots folder:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/tree/main/docs/03-proof/screenshots
 
 Recommended proof set:
 - pfSense interfaces, DHCP scope, LAN rule
