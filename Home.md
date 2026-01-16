@@ -11,8 +11,8 @@ This Wiki summarizes a pfSense-based VirtualBox homelab designed to practice fir
 
 ## Source repository
 All documentation and runbooks are maintained in the GitHub repo:
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune
 
 Recruiter quick links (in-repo):
-https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/recruiter-quick-links.md
+https://github.com/JonnyRiga/helpdesk-homelab-pfsense-intune/blob/main/docs/00-overview/recruiter-quick-links.md
 
