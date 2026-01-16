@@ -1,6 +1,6 @@
 # Helpdesk Homelab Knowledge Base
 
-This Wiki summarizes a pfSense-based VirtualBox homelab designed to practice first-line support workflows: Windows domain services, DNS/DHCP troubleshooting, remote support, and Intune (MDM) enrollment with compliance reporting.
+This Wiki summarizes a pfSense-based VirtualBox homelab designed to practice first-line support workflows: Windows domain services, DNS and DHCP troubleshooting, remote support, and Intune (MDM) enrollment with compliance reporting.
 
 ## Quick links
 - Architecture: [[Architecture]]
@@ -10,6 +10,9 @@ This Wiki summarizes a pfSense-based VirtualBox homelab designed to practice fir
 - Troubleshooting index: [[Troubleshooting Index]]
 
 ## Source repository
-All documentation and runbooks are maintained in the repo:
-- Repo overview: [docs/00-overview](https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune)
-- Recruiter quick links: docs/00-overview/recruiter-quick-links.md
+All documentation and runbooks are maintained in the GitHub repo:
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune
+
+Recruiter quick links (in-repo):
+https://github.com/JonnyRiga/helpdesk-homelab-virtualbox-intune/blob/main/docs/00-overview/recruiter-quick-links.md
+
